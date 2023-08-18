@@ -1,0 +1,1 @@
+The Scene Control is the heart of the VTT, with this window you will manipulte the Fog of War, Select the Image to display and so on! This window only opens if you Loaded or Created a Story.
