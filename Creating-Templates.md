@@ -1,0 +1,1 @@
+Switch to the "Artwork & Information"-Tab and click on the "Add Item" Button. A new dialog will open, select "Node" and give it a Name. If you already have Nodes, a Node can have a Parent Node.
