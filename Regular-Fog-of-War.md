@@ -1,0 +1,1 @@
+Regular Fog of War will be removed on loading a layer. To use regular Fog of War select "Imidiate" in the Selection. For Example your Layer displays a Building. You don't want to show the inside of the building, but the outside is okay. So you can use regular Fog of War to clear the Fog for the Outside of the Building.
