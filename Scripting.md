@@ -1,0 +1,1 @@
+Scripting is a very advanced feature and not very well documented! I'm sorry! Scripting is used to add Features to Open VTT. Like an Initiative Tracker. With Scripting you can add any C#-Code on top of the existing code.
