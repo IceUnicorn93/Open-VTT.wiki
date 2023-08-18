@@ -1,0 +1,1 @@
+The Section for the Grid Settings are in the top left corner and contains 2 Settings. "Player Window Size", enter the Size of your Player Screen here, if it's a 43" Screen, enter 43 "Display Grid for DM", check this Box if you want to see the Grid on the DM view as well
