@@ -1,0 +1,1 @@
+Fog of War is what a VTT makes a VTT and not simply an Image Display.
