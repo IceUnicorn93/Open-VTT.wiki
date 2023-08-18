@@ -1,0 +1,1 @@
+Click on "Import Map". This will open a dialoge to choose an image or a video file (animated map). Select the file you want and it will be added to the Session and will become the map for the active layer.
