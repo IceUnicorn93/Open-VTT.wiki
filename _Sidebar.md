@@ -14,6 +14,7 @@
       * [Pinging on the Map](---)
     * [Importing Maps](---)
     * [Display Maps](---)
+    * [Working with Fog of War](---)
       * [Understanding Fog of War](---)
       * [Regular Fog of War](---)
       * [Pre-Placed Fog of War](---)
