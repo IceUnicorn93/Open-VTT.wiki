@@ -1,0 +1,1 @@
+The Section "Autosave" has only one option. "Auto Save (Action Based)". If the checkbox is checked, each change in the Session will be safed automatically.
