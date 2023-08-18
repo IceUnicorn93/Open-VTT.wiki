@@ -1,0 +1,1 @@
+Click "New Scene" in the top. A new dialoge will open. Enter the Name for the new Scene and press okay.
