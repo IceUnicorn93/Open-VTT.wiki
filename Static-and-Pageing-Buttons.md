@@ -1,0 +1,1 @@
+There are 2 Kind of Button-Definitions for the StreamDeck. Static and Pageing. Static Buttons have a gray background. They aren't affected by pageing actions. Pageing Buttons have a black background. They will be switched out, everytime you switch a page.
