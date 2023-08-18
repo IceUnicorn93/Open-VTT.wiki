@@ -1,0 +1,1 @@
+The Notes System was a feature for me. I didn't like to bring my Notes to each Session, so I made a Notes System.
