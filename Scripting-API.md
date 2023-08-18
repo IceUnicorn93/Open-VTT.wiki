@@ -1,0 +1,1 @@
+Inside the Scripts folder you will find a text file called "Documentation.txt". This file lists all Classes with all accesible fields, propertys and methods. This is most likely to change somehow in the future, for now this is the best I can give you. Also you can have a look in the Source .. it's right there! Feel free to take a look!
