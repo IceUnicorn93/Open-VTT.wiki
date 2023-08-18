@@ -1,0 +1,1 @@
+Click "Layer Up" or "Layer Down" in order to navigate between Layers. The Current Layer is Displayed beneath the "Layer Down" Button.
