@@ -1,0 +1,1 @@
+On the Server, start the OpenVTT.Server.Exe, wait till the "config.xml" has been created, then close the Server.exe again. Open the config.xml with an editor of your choise and enter the IP-Adress of the Server and the Port the Server should run on. Safe the File and close it. Restart the Server.exe and let it stay open. The Server closes any inactive connections after 12 hours.
