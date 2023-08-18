@@ -1,0 +1,1 @@
+The Elgato StreamDeck is used in combination with Open VTT to quickly access certain functions. The Deck Operates with States. By default States are working with Scenes {Simply called "Scene"} and working with pre placed fog of war {Called "Fog of War"} are implemented. You can add your own States by using the Scripting functionallity.
