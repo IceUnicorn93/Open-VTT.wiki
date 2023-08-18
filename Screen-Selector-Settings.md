@@ -1,0 +1,3 @@
+The Section "Player Screen Selector" is located in the bottom of the Window since it needs the most space. You see a representation of your connected Displays/Screens. In the Top right Corner of the Section you will find a Selector for "Player", "InformationDisplayPlayer" and "InformationDisplayDM". Select "Player" and click on the Button, representing the Screen you would like to use as your Player Screeen. A small blue Popup will appear with a sigular button saying "Okay Close". Click "Okay Close" to confirm your Selection.
+
+"InformationDisplayPlayer" and "InformationDisplayDM" are used if you have a very specific Setup. They are used for my personal DM-Screen Setup. You don't need to configure them!
