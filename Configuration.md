@@ -1,0 +1,1 @@
+Click the "Configure" Button in the Start or Scene Control Window, a new Popup will open. Any changes to the Settings will be safed automatically!
