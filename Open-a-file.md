@@ -1,0 +1,1 @@
+Open the Tool (Open VTT.exe) and click "Load" A dialoge to select a file will open, select the Session.xml file you would like to load.
