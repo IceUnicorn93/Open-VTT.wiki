@@ -1,7 +1,7 @@
 [Home](https://github.com/IceUnicorn93/Open-VTT/wiki)
 * [Instructions](https://github.com/IceUnicorn93/Open-VTT/wiki/Instructions)
   * [Creating a Session/Story/Project](https://github.com/IceUnicorn93/Open-VTT/wiki/Creating-a-Session-Story-Project)
-  * [Loading a Session/Story/Project](https://github.com/IceUnicorn93/Open-VTT/wiki/Loading-a-Session-Story-Project)
+  * TODO - [Loading a Session/Story/Project](https://github.com/IceUnicorn93/Open-VTT/wiki/Loading-a-Session-Story-Project)
     * [Open a file](https://github.com/IceUnicorn93/Open-VTT/wiki/Open-a-file)
     * [Recently Opened files](https://github.com/IceUnicorn93/Open-VTT/wiki/Recently-Opened-files)
   * [Configuration](https://github.com/IceUnicorn93/Open-VTT/wiki/Configuration)
