@@ -1,0 +1,1 @@
+Switch to the "Artwork & Information"-Tab and click "Connect". Once your Connected the State will change to "Connected" with a green background. Click "Send Server (PUSH)" to send all your Notes to the Server. If you already did that, the Server will only request the changed files.
