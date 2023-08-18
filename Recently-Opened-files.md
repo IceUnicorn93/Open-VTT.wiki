@@ -1,0 +1,1 @@
+If you created a Session with this installation of Open VTT, you will see a List of the last 8 Sessions you worked on. Click the "Open" Button next to the Session you would like open, to load this Session.
