@@ -1,0 +1,1 @@
+Poligon Selection for the Fog of War is everything thats not a rctangle, a hexagon, a pentagon, every shape you can imagine! To use the Poligon Selection use "Poligon" in the Top. Use a Left click to start your poligon selection. Each new left click sets a new Poligon-Point. Once you selected the shape you want, use Right click to confirm your selection.
