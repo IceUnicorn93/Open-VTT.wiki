@@ -1,3 +1,7 @@
+This Sample Script will change the Name of the TabPage to the Name from the ConfigurationFile<br>
+It will Add a few Controls for the Author, Name & Version as well as the Description of the Plugin/Script how ever you want to call it<br>
+At last it will add a new Description to the Elgato StreamDeck and configures a simple Action.<br>
+<br>
 ```//Set the Text for the TabPage to the Name in the Configuration-File
 Page.Text = Config.Name;
 
