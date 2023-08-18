@@ -1,5 +1,4 @@
-```Test```
-//Set the Text for the TabPage to the Name in the Configuration-File
+```//Set the Text for the TabPage to the Name in the Configuration-File
 Page.Text = Config.Name;
 
 //Setting the Page-Size so the Anchors will work
@@ -45,4 +44,4 @@ description.ActionDescription[0,0] = "Test   Action";
 StreamDeckStatics.ActionList.Add(("Test   Action", new Action(() =>
 {
 	MessageBox.Show("Hello GitHub!");
-})));
+})));```
