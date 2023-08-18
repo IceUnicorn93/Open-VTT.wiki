@@ -1,0 +1,1 @@
+Fog of War hides certain areas of a map so players don't see everything directly. Each Layer can have multiple Fog of War "entities".
