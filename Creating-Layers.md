@@ -1,0 +1,1 @@
+Layers are created automatically. Click "Layer Up" or "Layer Down" in order to create a new Layer.
