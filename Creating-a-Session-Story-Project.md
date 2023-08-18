@@ -1,1 +1,1 @@
-TODO
+Open the Tool (Open VTT.exe) and click "Create" A dialoge to select a folder will open, select a Folder where your Session should be saved. In that folder a "Session.xml" File will be created. This folder will include a copy of everything assigned to this Session.
