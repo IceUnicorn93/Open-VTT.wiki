@@ -1,0 +1,1 @@
+This is absolutly a novelty feature and absolutly not requiered for using Open VTT. If you have an Elgato StreamDeck, you can use it with Open VTT. If you have the StreamDeck Software installed on your computer, please close/exit it before starting Open VTT, it will cause problems.
