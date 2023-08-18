@@ -3,7 +3,7 @@ This is Open VTT<br>
 <br>
 Made to be Open Source, light weight and expandable.<br>
 Don't let old weak hardware ruin your D&D DMing Expirience!<br>
-<br>
+
 ***
 
 Learn about [Configuration](https://github.com/IceUnicorn93/Open-VTT/wiki/Configuration) <br>
