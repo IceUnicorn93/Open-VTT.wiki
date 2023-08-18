@@ -1,0 +1,1 @@
+The Section for the Notes Server is located in the top right corner and has 2 Settings. IP-Adress and Port. If your using a remote Note System, enter the IP-Adress and Port of the Note Server here.
