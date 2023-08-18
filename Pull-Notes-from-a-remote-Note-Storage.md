@@ -1,0 +1,1 @@
+Switch to the "Artwork & Information"-Tab and click "Connect". Once your Connected the State will change to "Connected" with a green background. Click "Get Server (PULL)" to get all your Notes from the Server. If you already did that, the Server will only send the changed files.
