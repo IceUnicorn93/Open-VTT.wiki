@@ -1,4 +1,3 @@
-> [!NOTE]
 > You need to configure your Player Screen before Setting Active. Each time you set your Player-Screen, you need to restart Open VTT
 
 Click on "Set Active" in order to display the Map to the players.<br>
