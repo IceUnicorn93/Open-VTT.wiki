@@ -1,0 +1,1 @@
+Click on "Set Active" in order to display the Map to the players.
