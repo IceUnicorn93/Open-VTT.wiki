@@ -1,7 +1,7 @@
 For a CI_Release I will only test parts I changed.
 For example, if I changed something on the StreamDeck Implementation, I will only test those parts.
 
-For a Full Release I will test a every function, this includes:
+For a full Release I will test a every function, this includes:
 - Creating a new Story and Import files
 - Opening the new created Story
 - Opening an old Story
@@ -20,3 +20,6 @@ For a Full Release I will test a every function, this includes:
 - Testing Pull from a Note Server
 - Testing Push to a Note Server
 - Displaying of the Information Displays including pings
+- Testing if Scripting isn't broken
+<br>
+Only if all tests are successfull I will put out a full release!
